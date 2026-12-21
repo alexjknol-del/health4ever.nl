@@ -6,6 +6,33 @@ D = _dt.date
 
 ARTICLES = [
 {
+"slug":'goed-slapen-na-een-blessure-of-operatie',
+  "title":'Goed slapen na een blessure of operatie',
+  "cat":"leefstijl",
+  "date":D(2026,12,21),
+  "mins":3,
+  "excerpt":'Na een val of een operatie is liggen ineens geen vanzelfsprekendheid meer.',
+  "body":"""
+<p>Na een val of een operatie is liggen ineens geen vanzelfsprekendheid meer. Elke beweging doet pijn, je vertrouwde slaaphouding gaat niet en de nachten lijken eindeloos. Toch is slaap juist dan belangrijk, want het lichaam herstelt vooral 's nachts.</p>
+<h2>Pijn en slaap houden elkaar vast</h2>
+<p>Pijn maakt slapen moeilijk, en slecht slapen maakt pijn erger. Wie weinig slaapt, is gevoeliger voor pijnprikkels. Dat maakt het belangrijk om allebei aan te pakken. Bespreek met je huisarts of specialist hoe je de pijn 's nachts kunt beperken, en wanneer je pijnstillers het beste kunt innemen. Dat geldt bijvoorbeeld bij <a href="https://gaapslaap.nl/slapen-met-gekneusde-ribben-hoe-maak-je-het-dragelijk/">slapen met gekneusde ribben</a>, waarbij elke ademhaling voelbaar is.</p>
+<h2>Slapen met gekneusde ribben</h2>
+<p>Bij gekneusde ribben doen vooral omdraaien en opstaan pijn. Veel mensen slapen het prettigst half rechtop, met een paar extra kussens in de rug of in een stoel met een verstelbare rugleuning. Op de rug of op de onbeschadigde kant liggen is vaak beter te doen dan op de pijnlijke kant.</p>
+<p>Houd een kussen bij de hand om tegen je borst te drukken als je moet hoesten of niezen. Dat geeft steun. Adem af en toe bewust diep in, ook al doet het pijn. Wie te oppervlakkig ademt, loopt het risico op een longontsteking. Krijg je koorts of word je benauwd, neem dan contact op met de huisarts.</p>
+<h2>Na een operatie aan knie of heup</h2>
+<p>Na een nieuwe knie of heup zijn de eerste weken vaak lastig. Het gewricht is gezwollen, je kunt niet op alle kanten liggen en de nachten zijn onrustig. Veel patiënten noemen <a href="https://gaapslaap.nl/slecht-slapen-na-een-nieuwe-knie-hoe-herstel-je-beter/">slecht slapen na een nieuwe knie</a> als een van de zwaarste kanten van het herstel. Dat is normaal en wordt meestal beter naarmate de zwelling afneemt.</p>
+<p>Volg de adviezen van je fysiotherapeut en orthopeed over slaaphoudingen. Een kussen onder of tussen de benen kan helpen, afhankelijk van welk gewricht het is en wat je arts toestaat.</p>
+<h2>De slaapkamer aanpassen</h2>
+<p>Zorg dat je makkelijk uit bed kunt komen. Een bed dat te laag is, maakt opstaan zwaar. Leg de dingen die je 's nachts nodig hebt binnen handbereik: water, telefoon, medicijnen volgens voorschrift, een lampje. Een nachtlampje voorkomt dat je in het donker struikelt als je naar het toilet moet.</p>
+<p>Houd de kamer koel. Pijn en zwelling voelen in een warme kamer vaak heviger.</p>
+<h2>Overdag helpt ook</h2>
+<p>Wat je overdag doet, beïnvloedt de nacht. Beweeg zoveel als je arts of fysiotherapeut adviseert. Ga naar buiten voor daglicht, ook als het maar even is. Doe overdag geen lange dutjes, zodat je 's avonds moe genoeg bent.</p>
+<p>Houd een paar weken een eenvoudig slaapdagboek bij. Noteer hoe laat je naar bed gaat, hoe vaak je wakker wordt en hoe je je voelt. Dat helpt bij het gesprek met je arts.</p>
+<h2>Geduld</h2>
+<p>Herstel kost tijd, en slaap komt vaak als laatste terug. Merk je na een paar weken nog geen verbetering, of wordt het slechter, bespreek het dan opnieuw met je arts. Er is vaak meer mogelijk dan je denkt, van een andere pijnstilling tot een tijdelijke aanpassing van je bed.</p>
+"""
+},
+{
 "slug":"bekkenbodem-ontspannen-en-aanspannen",
   "title":"Bekkenbodem: waarom ontspannen net zo belangrijk is als aanspannen",
   "cat":"beweging",
