@@ -538,6 +538,32 @@ ARTICLES = [
 """
 },
 {
+"slug":"eerste-afspraak-haptotherapeut",
+"title":'De eerste afspraak bij een haptotherapeut: wat kun je verwachten?',
+"cat":"mentaal",
+"date":D(2026,12,26),
+"mins":2,
+"excerpt":'Hoe ziet een eerste afspraak bij een haptotherapeut eruit, moet er iets uit en wat neem je mee? Een nuchtere uitleg voor wie het overweegt.',
+"body":"""
+<p>Veel mensen horen van haptotherapie via een vriend of de huisarts en haken dan af op één vraag: wat gaat er eigenlijk gebeuren? Aangeraakt worden door een onbekende klinkt voor de een vanzelfsprekend en voor de ander spannend. Een beeld van de eerste afspraak helpt om te bepalen of het iets voor je is.</p>
+<h2>Het begint met een gesprek</h2>
+<p>Een sessie duurt meestal rond de vijftig minuten. De eerste keer gaat een groot deel daarvan op aan praten. De therapeut vraagt waar je tegenaan loopt, hoe lang dat al speelt en hoe je slaapt, werkt en beweegt. Ook medische informatie komt aan bod, bijvoorbeeld of je onder behandeling bent en welke medicijnen je gebruikt.</p>
+<p>Een goed antwoord hoef je niet voor te bereiden. "Ik ben snel moe en ik weet niet waarom" is genoeg om mee te beginnen.</p>
+<h2>Aandacht voor wat je lichaam doet</h2>
+<p>Daarna verschuift de aandacht van het verhaal naar het lichaam. Dat kan staand, zittend of liggend op een behandelbank. De therapeut kijkt hoe je ademt en waar je spanning vasthoudt, en gebruikt aanraking om je dat zelf te laten merken. Vaak gebeurt dat met kleren aan, of je doet alleen je schoenen en trui uit. Wat er gebeurt, wordt vooraf verteld, en je kunt altijd zeggen dat je iets niet prettig vindt.</p>
+<p>Aanraking is hier geen massage. Het doel is niet om een spier los te maken. Het gaat erom dat je opmerkt hoe je reageert: trek je je schouders op, houd je je adem in, of kun je het laten gebeuren?</p>
+<h2>Oefeningen in het dagelijks leven</h2>
+<p>Aan het eind bespreek je wat opviel. Soms krijg je een kleine oefening mee. Een voorbeeld is een paar keer per dag voelen hoe je op je stoel zit, voordat je een telefoontje opneemt. Dat lijkt weinig. Maar wie de hele dag vanuit het hoofd werkt, merkt spanning vaak pas op als er al hoofdpijn is.</p>
+<h2>Voor wie is het bedoeld?</h2>
+<p>Mensen kloppen aan met stress, spanningsklachten, moeite met grenzen aangeven of na een periode van ziekte. Haptotherapie vervangt geen medisch onderzoek. Heb je onverklaarde pijn, val je zonder reden af of ben je langere tijd somber, ga dan eerst naar de huisarts. De twee kunnen daarna prima naast elkaar bestaan.</p>
+<h2>Een praktijk kiezen</h2>
+<p>Let op de opleiding van de therapeut en op aansluiting bij een beroepsvereniging. Vraag of je zorgverzekeraar iets vergoedt; dat hangt af van je aanvullende pakket. Kijk ook of een praktijk meer aanbiedt dan alleen gesprekken. Bij HaptoMotion in Amsterdam Oost bijvoorbeeld kun je terecht voor <a href="https://www.haptomotion.nl/haptotherapie-en-haptonomie-in-amsterdam/">haptotherapie en haptonomie in Amsterdam</a>, en is er ook oefentherapie Mensendieck in dezelfde praktijk.</p>
+<p>Het belangrijkste blijft of het klikt. Je mag na de eerste keer gerust besluiten dat het niets voor je is, of dat je liever bij iemand anders verdergaat.</p>
+<h2>Praktisch voor de eerste keer</h2>
+<ul><li>Trek kleding aan waarin je makkelijk beweegt.</li><li>Plan niet meteen erna een vergadering, zodat je even kunt nalopen wat je hebt gemerkt.</li><li>Neem een lijst mee van medicijnen en eerdere behandelingen.</li><li>Schrijf na afloop twee dingen op die je opvielen. Dat helpt bij het volgende gesprek.</li></ul>
+"""
+},
+{
 "slug":"belang-van-seksuele-voorlichting-bij-kinderen",
 "title":"Het belang van seksuele voorlichting bij kinderen",
 "cat":"leefstijl",
